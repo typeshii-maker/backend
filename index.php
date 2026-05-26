@@ -19,13 +19,26 @@
     <?php
     echo "Hello Students<br>";
     
-    echo "Niko classss!!!!<br>";
+    echo "Be composed!!!!<br>";
 
     //Handling form submission
 
     $username = $_POST['username'];
     echo $username;
-    
+     
+    //control statements
+
+    $age = 20;
+
+      //else statements
+
+      if($age >= 18){
+        echo "Age is" . $age.".That is an adult";
+
+      }else{
+        echo "That is a minor";
+      }
     ?>
+
 </body>
 </html>
